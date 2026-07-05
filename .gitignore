@@ -1,0 +1,14 @@
+.DS_Store
+.AppleDouble
+.LSOverride
+.mplconfig/
+
+# OS/editor temporary files
+*.swp
+*.tmp
+~$*
+
+# Local source data and supporting references kept out of the public repo
+내가맡은파트/분석데이터/
+참고자료들/
+성준원에게 보내준파일/
